@@ -1,0 +1,55 @@
+# responsive
+
+A Claude Code plugin that reviews and fixes frontend code for mobile-first responsive design, Core Web Vitals, touch accessibility, and PWA readiness.
+
+## Install
+
+```bash
+claude plugin add actually-useful-ai/responsive
+```
+
+## Usage
+
+```
+/responsive                    # Review recent git changes
+/responsive src/               # Review a directory
+/responsive components/Nav.tsx # Review a specific file
+```
+
+## What It Checks
+
+**Layout** -- Mobile-first breakpoints, CSS Grid/Flexbox patterns, container queries, fluid `clamp()` sizing, no horizontal scroll at 320px.
+
+**Touch & Interaction** -- Touch targets (44px minimum), correct input types for virtual keyboards, visible labels, safe area padding for notched devices, focus-visible styles.
+
+**Motion** -- `prefers-reduced-motion` media query on every animation (mandatory), GPU-accelerated properties only (transform/opacity), sensible durations.
+
+**Core Web Vitals** -- LCP optimization (preload hero images, fetchpriority), CLS prevention (image dimensions, aspect-ratio), INP (debounced handlers, no main-thread blocking).
+
+**Images** -- `srcset`/`sizes` for responsive images, lazy loading below the fold, AVIF/WebP with fallbacks.
+
+**Fonts** -- `font-display: swap`, preload critical fonts.
+
+**Bundles** -- Route-based code splitting, tree shaking, specific imports over barrel imports.
+
+**PWA** -- Viewport meta tag, theme-color, manifest.json template, service worker registration, native packaging overview (Capacitor, TWA).
+
+## Example Queries
+
+```
+/responsive src/components/
+```
+> Reviews all components for responsive issues -- touch targets, breakpoints, image sizing, motion accessibility.
+
+```
+/responsive app/layout.tsx
+```
+> Checks the root layout for viewport meta, theme-color, font loading strategy, and CLS risks.
+
+## Author
+
+Luke Steuber -- [lukesteuber.com](https://lukesteuber.com)
+
+## License
+
+MIT

@@ -1,0 +1,23 @@
+{
+  "name": "responsive",
+  "version": "1.0.0",
+  "description": "Mobile-first responsive design, PWA patterns, Core Web Vitals, and touch accessibility for Claude Code",
+  "author": {
+    "name": "Luke Steuber",
+    "url": "https://github.com/lukeslp"
+  },
+  "homepage": "https://github.com/actually-useful-ai/responsive",
+  "repository": "https://github.com/actually-useful-ai/responsive",
+  "license": "MIT",
+  "keywords": [
+    "responsive",
+    "mobile-first",
+    "pwa",
+    "core-web-vitals",
+    "touch",
+    "accessibility",
+    "performance",
+    "css",
+    "tailwind"
+  ]
+}

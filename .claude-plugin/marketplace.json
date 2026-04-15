@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "actually-useful-ai-responsive",
+  "description": "Mobile-first responsive design, PWA, Core Web Vitals, touch accessibility",
+  "owner": {
+    "name": "Luke Steuber",
+    "email": "luke@lukesteuber.com"
+  },
+  "plugins": [
+    {
+      "name": "responsive",
+      "source": "./",
+      "description": "Mobile-first responsive design, PWA patterns, Core Web Vitals, and touch accessibility for Claude Code",
+      "version": "1.0.0",
+      "category": "frontend",
+      "homepage": "https://github.com/actually-useful-ai/responsive"
+    }
+  ]
+}
