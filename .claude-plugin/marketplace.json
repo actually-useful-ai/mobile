@@ -8,12 +8,12 @@
   },
   "plugins": [
     {
-      "name": "responsive",
+      "name": "mobile",
       "source": "./",
       "description": "Mobile-first responsive design, PWA patterns, Core Web Vitals, and touch accessibility for Claude Code",
       "version": "1.0.0",
       "category": "frontend",
-      "homepage": "https://github.com/actually-useful-ai/responsive"
+      "homepage": "https://github.com/actually-useful-ai/mobile"
     }
   ]
 }

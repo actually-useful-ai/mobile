@@ -1,5 +1,5 @@
 ---
-name: responsive
+name: mobile
 description: "Mobile-first responsive design, PWA patterns, Core Web Vitals, touch accessibility. Reviews and improves frontend code for cross-device compatibility."
 allowed-tools: Read, Grep, Glob, Bash, Agent
 ---

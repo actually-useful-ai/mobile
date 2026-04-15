@@ -1,5 +1,5 @@
 ---
-name: responsive
+name: mobile
 description: "Mobile-first responsive design, PWA, Core Web Vitals, touch accessibility. Usage: /responsive [path]"
 arguments:
   - name: path

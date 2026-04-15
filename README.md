@@ -5,7 +5,7 @@ A Claude Code plugin that reviews and fixes frontend code for mobile-first respo
 ## Install
 
 ```bash
-claude plugin add actually-useful-ai/responsive
+claude plugin add actually-useful-ai/mobile
 ```
 
 ## Usage
