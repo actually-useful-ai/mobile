@@ -1,19 +1,20 @@
-# responsive
+# mobile
 
 A Claude Code plugin that reviews and fixes frontend code for mobile-first responsive design, Core Web Vitals, touch accessibility, and PWA readiness.
 
 ## Install
 
 ```bash
-claude plugin add actually-useful-ai/mobile
+claude plugin marketplace add actually-useful-ai/mobile
+claude plugin install mobile@actually-useful-ai-mobile
 ```
 
 ## Usage
 
 ```
-/responsive                    # Review recent git changes
-/responsive src/               # Review a directory
-/responsive components/Nav.tsx # Review a specific file
+/mobile                    # Review recent git changes
+/mobile src/               # Review a directory
+/mobile components/Nav.tsx # Review a specific file
 ```
 
 ## What It Checks
@@ -37,19 +38,21 @@ claude plugin add actually-useful-ai/mobile
 ## Example Queries
 
 ```
-/responsive src/components/
+/mobile src/components/
 ```
 > Reviews all components for responsive issues -- touch targets, breakpoints, image sizing, motion accessibility.
 
 ```
-/responsive app/layout.tsx
+/mobile app/layout.tsx
 ```
 > Checks the root layout for viewport meta, theme-color, font loading strategy, and CLS risks.
 
-## Author
+## Development and Limits
 
-Luke Steuber -- [lukesteuber.com](https://lukesteuber.com)
+Edit the Markdown files directly. There is no build step, dependency installation, or test suite. The plugin requires Claude Code and provides review instructions; it does not run browser tests or measure Core Web Vitals.
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
+
+Copyright (c) 2026 Luke Steuber
