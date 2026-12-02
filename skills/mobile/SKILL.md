@@ -4,7 +4,7 @@ description: "Mobile-first responsive design, PWA patterns, Core Web Vitals, tou
 allowed-tools: Read, Grep, Glob, Bash, Agent
 ---
 
-# Responsive
+# Mobile
 
 Review and fix frontend code for mobile-first responsive design, performance, and touch accessibility.
 

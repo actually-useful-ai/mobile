@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "actually-useful-ai-responsive",
+  "name": "actually-useful-ai-mobile",
   "description": "Mobile-first responsive design, PWA, Core Web Vitals, touch accessibility",
   "owner": {
     "name": "Luke Steuber",

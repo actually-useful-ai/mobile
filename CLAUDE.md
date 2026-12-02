@@ -1,4 +1,4 @@
-# responsive
+# mobile
 
 Claude Code plugin for mobile-first responsive design review.
 
@@ -6,15 +6,15 @@ Claude Code plugin for mobile-first responsive design review.
 
 ```
 .claude-plugin/          Plugin metadata
-skills/responsive/
-  SKILL.md               Consolidated responsive/mobile skill
+skills/mobile/
+  SKILL.md               Mobile review skill
 commands/
-  responsive.md          /responsive command entry point
+  mobile.md              /mobile command entry point
 ```
 
 ## What It Covers
 
-One command (`/responsive [path]`) that reviews frontend code against:
+One command (`/mobile [path]`) that reviews frontend code against:
 
 - **Layout**: Mobile-first breakpoints, CSS Grid/Flexbox, container queries, fluid typography
 - **Touch**: 44px+ targets, input types, safe areas, navigation patterns
